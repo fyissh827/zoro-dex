@@ -1,6 +1,7 @@
 // next.config.js
 /** @type {import('next').NextConfig} */
 const path = require('path');
+const scroller = require('tailwind-scroller');
 
 module.exports = {
   webpack(config) {
