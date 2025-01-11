@@ -96,6 +96,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# next
+/.next
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
