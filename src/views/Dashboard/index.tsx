@@ -216,6 +216,7 @@ export const DashboardUi: React.FC<DashboardUiProps> = ({
               />
             )}
           </div>
+          
         </div>
 
         {isFeatureEnabled('isolatedPools') ? (

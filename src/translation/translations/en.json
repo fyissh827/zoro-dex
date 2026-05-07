@@ -191,6 +191,14 @@
       },
       "title": "Connect your wallet"
     },
+   "contractCallBanner": {
+  "title": "Contract Call",
+  "buttonLabel": "Contract Call",
+  "description": "Fetch and display the total supply from the smart contract.",
+  "illustration": {
+    "alt": "Illustration of a smart contract"
+  }
+},
     "searchInput": {
       "placeholder": "Search asset",
       "placeholderIsolatedPools": "Search asset"

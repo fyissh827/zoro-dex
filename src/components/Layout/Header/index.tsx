@@ -2,6 +2,7 @@
 /** @jsxImportSource @emotion/react */
 //import ClaimRewardButton from '../ClaimRewardButton';
 import ConnectButton from '../ConnectButton';
+import ContractCallButton from '../contractCallButton';
 import { Toolbar } from '../Toolbar';
 import Breadcrumbs from './Breadcrumbs';
 import { useStyles } from './styles';
@@ -18,7 +19,8 @@ const Header: React.FC = () => {
 
         <div css={styles.ctaContainer}>
           {/*<ClaimRewardButton css={styles.claimXvsButton} /> */}
-          <ConnectButton />
+         <div><ContractCallButton /></div> 
+          <div className='ml-10'><ConnectButton className='ml-10'/></div>
         </div>
       </Toolbar>
     </AppBar>
